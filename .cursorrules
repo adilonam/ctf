@@ -1,0 +1,8 @@
+# Python Rules
+
+- Use type hints for function parameters and return types
+- Follow PEP 8 style guide for code formatting
+- Write clear, descriptive variable and function names
+- use this python : /Users/adil/miniconda3/envs/ctf/bin/python
+- to install use : /Users/adil/miniconda3/envs/ctf/bin/python -m pip ...
+
