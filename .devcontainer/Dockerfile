@@ -1,8 +1,8 @@
 FROM mcr.microsoft.com/devcontainers/python:3.12
 
 
-# Install xxd and netcat-openbsd
-RUN apt-get update && apt-get install -y xxd netcat-openbsd && apt-get clean && rm -rf /var/lib/apt/lists/*
+# Install xxd, netcat-openbsd, nmap, ping, and vim
+RUN apt-get update && apt-get install -y xxd netcat-openbsd nmap iputils-ping vim && apt-get clean && rm -rf /var/lib/apt/lists/*
 
 # Install Jupyter for notebook support and pwntools for exploitation tasks
 RUN pip install --no-cache-dir --upgrade pip && \
